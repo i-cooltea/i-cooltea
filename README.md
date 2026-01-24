@@ -1,13 +1,11 @@
                                             
 ----        
 <p align="center">  
-  <img src="image/gopher.png" alt="gopher" width="150" />
+  <img src="image/gopher.png" alt="gopher" width="250" />
 </p> 
 <div style="display: flex; justify-content: space-between; align-items: center;">
 <h1>Hello! I'm i-cooltea.  </h1>   
 </div>
-
----
 
 > Go 码农一枚，全栈打杂专业户。后端用 Go 写得飞快，前端也能撸出漂亮界面。<br/>
 > 信奉“少即是多”，讨厌重复造轮子——除非轮子不够圆 😄。
